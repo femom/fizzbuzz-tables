@@ -27,9 +27,9 @@ Une page à deux sections : une grille FizzBuzz de 1 à 100, et les tables de mu
 
 ## Aperçu
 
-![Grille FizzBuzz](assets/capture1.pngcapture1.png)
-![Tables de multiplication](assets/capture2.pngcapture2.png)
-![Tables de multiplication](assets/capture3.pngcapture3.png)
+![Grille FizzBuzz](assets/capture1.png)
+![Tables de multiplication](assets/capture2.png)
+![Tables de multiplication](assets/capture3.png)
 
 ## Structure du projet
 
