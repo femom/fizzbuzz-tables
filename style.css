@@ -1,0 +1,160 @@
+:root {
+  --bleu: #3b82f6;
+  --vert: #10b981;
+  --violet: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background: #1f2937;
+  padding: 20px;
+}
+
+.entete {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.entete h1 {
+  font-size: 32px;
+  color: whitesmoke;
+  margin-bottom: 10px;
+}
+
+.sous-titre {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.nav-interne {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.nav-interne a {
+  color: whitesmoke;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.nav-interne a:hover,
+.nav-interne a:focus-visible {
+  background-color: var(--bleu);
+  border-color: var(--bleu);
+}
+
+.carte {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto 24px auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.466);
+  border: 1px solid rgba(0, 0, 0, 0.39);
+}
+
+.carte h2 {
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+/* --- Grille FizzBuzz --- */
+
+.grille-fizzbuzz {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.case {
+  background-color: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 4px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.15s;
+}
+
+.case:hover {
+  transform: scale(1.08);
+}
+
+.fizz {
+  background-color: var(--bleu);
+  color: white;
+}
+
+.buzz {
+  background-color: var(--vert);
+  color: white;
+}
+
+.fizzbuzz {
+  background-color: var(--violet);
+  color: white;
+}
+
+/* --- Tables de multiplication --- */
+
+.conteneur-tables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.carte-table {
+  background-color: #f9fafb;
+  border-radius: 10px;
+  padding: 16px;
+  min-width: 140px;
+  flex: 1 1 140px;
+}
+
+.carte-table h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: var(--bleu);
+  display: flex;
+  justify-content: center;
+}
+
+.carte-table ul {
+  list-style: none;
+  font-size: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.507);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.466);
+}
+
+.carte-table li {
+  padding: 2px 0;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.507);
+}
+
+.pied {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  .grille-fizzbuzz {
+    grid-template-columns: repeat(10, 1fr);
+  }
+}
