@@ -66,6 +66,7 @@ body {
   border: 1px solid rgba(0, 0, 0, 0.39);
 }
 
+
 .carte h2 {
   margin-bottom: 16px;
   font-size: 22px;
@@ -91,6 +92,7 @@ body {
 
 .case:hover {
   transform: scale(1.08);
+  cursor: pointer;
 }
 
 .fizz {
@@ -122,6 +124,14 @@ body {
   padding: 16px;
   min-width: 140px;
   flex: 1 1 140px;
+}
+.carte-table:hover {
+  transform: scale(1.03);
+  transition: transform 0.4s;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(8, 8, 8, 0.568);
+  background-color: #1f2937;
+  color: white;
 }
 
 .carte-table h3 {
